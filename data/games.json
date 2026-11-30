@@ -50,46 +50,6 @@
     "platform": "3DM"
   },
   {
-    "title": "极品飞车18：宿敌",
-    "url": "https://www.3dmgame.com/games/needforspeed18/",
-    "image": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20180522/1526960029_838372.jpg",
-    "description": "类型：赛车游戏 | 制作：Ghost | 平台：PC | 发行：EA Games",
-    "source": "3DM-排行榜",
-    "date": "2013-11-19",
-    "type": "赛车游戏",
-    "platform": "3DM"
-  },
-  {
-    "title": "侠盗猎车：圣安地列斯",
-    "url": "https://www.3dmgame.com/games/gtasa/",
-    "image": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20180521/1526889917_469019.jpg",
-    "description": "类型：动作游戏 | 制作： Rockstar Games | 平台：PC | 发行： Rockstar Games",
-    "source": "3DM-排行榜",
-    "date": "2005-06-06",
-    "type": "动作游戏",
-    "platform": "3DM"
-  },
-  {
-    "title": "归唐",
-    "url": "https://www.3dmgame.com/games/gt/",
-    "image": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20250620/1750384793_164625.jpg",
-    "description": "类型：角色扮演 | 制作：网易游戏 | 平台：PC | 发行：网易游戏",
-    "source": "3DM-排行榜",
-    "date": "",
-    "type": "角色扮演",
-    "platform": "3DM"
-  },
-  {
-    "title": "逃生",
-    "url": "https://www.3dmgame.com/games/outlast/",
-    "image": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20180524/1527163771_977165.png",
-    "description": "类型：动作游戏 | 制作：Red Barrels | 平台：PC | 发行：Red Barrels",
-    "source": "3DM-排行榜",
-    "date": "2024-04-18",
-    "type": "动作游戏",
-    "platform": "3DM"
-  },
-  {
     "title": "生化危机9：安魂曲",
     "url": "https://www.3dmgame.com/games/shwj9/",
     "image": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20250820/1755654837_203659.jpg",
@@ -97,26 +57,6 @@
     "source": "3DM-排行榜",
     "date": "2026-02-27",
     "type": "动作游戏",
-    "platform": "3DM"
-  },
-  {
-    "title": "植物大战僵尸",
-    "url": "https://www.3dmgame.com/games/pvz/",
-    "image": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20180612/1528772396_505589.jpg",
-    "description": "类型：休闲益智 | 制作：宝开 | 平台：PC | 发行：PopCap Games",
-    "source": "3DM-排行榜",
-    "date": "2009-12-14",
-    "type": "休闲益智",
-    "platform": "3DM"
-  },
-  {
-    "title": "宝可梦：剑/盾",
-    "url": "https://www.3dmgame.com/games/pokemonswordshield/",
-    "image": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20190802/1564708787_271757.jpg",
-    "description": "类型：角色扮演 | 制作：GameFreak | 平台：Switch | 发行：Nintendo",
-    "source": "3DM-排行榜",
-    "date": "2019-11-15",
-    "type": "角色扮演",
     "platform": "3DM"
   },
   {
@@ -130,6 +70,26 @@
     "platform": "3DM"
   },
   {
+    "title": "荒野大镖客：救赎2",
+    "url": "https://www.3dmgame.com/games/rdr2/",
+    "image": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20250813/1755052464_344411.jpg",
+    "description": "类型：角色扮演 | 制作：Rockstar Games | 平台：PC | 发行：Rockstar",
+    "source": "3DM-排行榜",
+    "date": "2019-12-06",
+    "type": "角色扮演",
+    "platform": "3DM"
+  },
+  {
+    "title": "赛博朋克2077",
+    "url": "https://www.3dmgame.com/games/cyberpunk2077/",
+    "image": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20201022/1603349350_903224.jpg",
+    "description": "类型：动作角色 | 制作：CD PROJEKT RED | 平台：PC | 发行：CD Projekt RED",
+    "source": "3DM-排行榜",
+    "date": "2020-12-10",
+    "type": "动作角色",
+    "platform": "3DM"
+  },
+  {
     "title": "侠盗猎车：罪恶都市",
     "url": "https://www.3dmgame.com/games/gtavc/",
     "image": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20180723/1532312851_492020.jpg",
@@ -137,6 +97,16 @@
     "source": "3DM-排行榜",
     "date": "2003-05-13",
     "type": "角色扮演",
+    "platform": "3DM"
+  },
+  {
+    "title": "怪物猎人：世界",
+    "url": "https://www.3dmgame.com/games/monsterhunterworld/",
+    "image": "https://img.3dmgame.com/uploads/images/thumbkwdfirst/20250813/1755052439_450888.jpg",
+    "description": "类型：动作游戏 | 制作：卡普空 | 平台：PC | 发行：卡普空",
+    "source": "3DM-排行榜",
+    "date": "2018-08-09",
+    "type": "动作游戏",
     "platform": "3DM"
   },
   {
@@ -1020,6 +990,37 @@
     "platform": "ali213"
   },
   {
+    "title": "焚剑 残阳恩仇录|豪华中文|Build.26990448+预购特典+全DLC-支持手柄|解压即撸|",
+    "url": "https://www.gamer520.com/126296.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2561460/a0377e799224f53719794e8931456a3149344bbd/capsule_616x353.jpg?t=1794465804",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-30 07:35",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "侠盗猎车手6 完整版|豪华中文|V1.0.2.1+全DLC-支持手柄|解压慢撸|",
+    "url": "https://www.gamer520.com/126537.html",
+    "image": "https://img.odbgo.com/i/2026/11/24/6b0476ae0813d.jpg",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-30 12:00",
+    "type": "",
+    "platform": "GAMER520",
+    "rank_hot": 62
+  },
+  {
+    "title": "NBA 2K27 巅峰版|豪华中文|Build.26799507+预购特典+全季票+全DLC-支持手柄|解压即撸|",
+    "url": "https://www.gamer520.com/120889.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/4356430/f36173562a29d72ec0da4bfcd5e66e5825b671e0/capsule_616x353.jpg?t=1787761691",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-30 10:00",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
     "title": "火焰纹章 万缕千丝|豪华中文|V0.5.2+集成织命工坊MOD+4K120帧+全DLC-支持手柄|解压即撸|",
     "url": "https://www.gamer520.com/125630.html",
     "image": "https://img.odbgo.com/i/2026/11/14/6af7a5ae63a4f.jpg",
@@ -1100,6 +1101,26 @@
     "platform": "GAMER520"
   },
   {
+    "title": "第二太阳|官方中文|Build.27016749+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/127022.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2085620/d4c16299036730633c706d0529600721bbcacec7/capsule_616x353.jpg?t=1772794563",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-30 07:31",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "杀手 暗杀世界|豪华中文|V3.300-巴瓦马任务+全DLC+季票+修改器+解锁存档|解压即撸|",
+    "url": "https://www.gamer520.com/81994.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/257293613/6c831ee56eeb644aa8cc8a01e6ba1530a91c43b0/movie_600x337.jpg",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-30 07:30",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
     "title": "末日危城 希望|官方中文|Build.27002903+全DLC|解压即撸|",
     "url": "https://www.gamer520.com/106237.html",
     "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/4249700/237f28f87caf502e43ad58becd2c747564415217/capsule_616x353.jpg?t=1769028946",
@@ -1130,6 +1151,16 @@
     "platform": "GAMER520"
   },
   {
+    "title": "奥术深渊|官方中文|Build.27011506+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/127015.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/4966990/ee021bf344194525e6be74b398b6a4be879651d8/capsule_616x353.jpg?t=1795529408",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-30 07:17",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
     "title": "亡灵苏生|官方中文|Build.26990699+全DLC|解压即撸|",
     "url": "https://www.gamer520.com/126759.html",
     "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/5172860/aa42772636dd23b235ec8e29aa227bf2240b734d/capsule_616x353_schinese.jpg?t=1792790775",
@@ -1156,16 +1187,6 @@
     "description": "",
     "source": "GAMER520",
     "date": "2026-11-30 07:16",
-    "type": "",
-    "platform": "GAMER520"
-  },
-  {
-    "title": "挂机伏魔录|官方中文|Build.27006418+全DLC|解压即撸|",
-    "url": "https://www.gamer520.com/126796.html",
-    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/5497040/b19b7b26d0685527cab85dab69c69c4e142f9deb/capsule_616x353.jpg?t=1795655015",
-    "description": "",
-    "source": "GAMER520",
-    "date": "2026-11-30 07:15",
     "type": "",
     "platform": "GAMER520"
   },
@@ -1330,9 +1351,39 @@
     "platform": "GAMER520"
   },
   {
+    "title": "从零开始的钓鱼人生Lift|官方中文|Build.26966501+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/127017.html",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4889630/38b6c6ba33cb8f4d53916b151971e8e09a1fdd1d/capsule_616x353.jpg?t=1795162806",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-30 07:00",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
     "title": "摸鱼修个仙|官方中文|Build.26993318+全DLC|解压即撸|",
     "url": "https://www.gamer520.com/126696.html",
     "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/5508050/8f6730c470039ca972d2dde5232313fd4ebc91b2/capsule_616x353.jpg?t=1794895239",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-30 07:00",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "逃亡核心 Exodus Core|官方中文|Build.27003508+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/127012.html",
+    "image": "https://img.odbgo.com/i/2026/11/30/6b0cea2534fca.jpg",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-30 07:00",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "勇闯华强北|官方中文|Build.26866578+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/127010.html",
+    "image": "https://img.odbgo.com/i/2026/11/30/6b0ce9a679f16.jpg",
     "description": "",
     "source": "GAMER520",
     "date": "2026-11-30 07:00",
@@ -1348,17 +1399,6 @@
     "date": "2026-11-30 07:00",
     "type": "",
     "platform": "GAMER520"
-  },
-  {
-    "title": "侠盗猎车手6 完整版|豪华中文|V1.0.2.1+全DLC-支持手柄|解压慢撸|",
-    "url": "https://www.gamer520.com/126537.html",
-    "image": "https://img.odbgo.com/i/2026/11/24/6b0476ae0813d.jpg",
-    "description": "",
-    "source": "GAMER520",
-    "date": "2026-11-29 10:15",
-    "type": "",
-    "platform": "GAMER520",
-    "rank_hot": 67
   },
   {
     "title": "塞尔达传说 王国之泪|豪华中文|V1.4.3Fix3-4K240帧-云巅神域-破界而行-支持手柄|解压即撸|",
@@ -1653,7 +1693,7 @@
     "date": "2026-11-28 07:50",
     "type": "",
     "platform": "GAMER520",
-    "rank_hot": 58
+    "rank_hot": 57
   },
   {
     "title": "虚妄爱丽丝 歧梦重缘|官方中文|Build.26889569+全DLC|解压即撸|",
@@ -1947,26 +1987,6 @@
     "platform": "GAMER520"
   },
   {
-    "title": "欠债与恋爱相连 Love in Debt!?|官方中文|Build.26989448+全DLC|解压即撸|",
-    "url": "https://www.gamer520.com/126917.html",
-    "image": "https://img.odbgo.com/i/2026/11/28/6b0a80a325c18.jpg",
-    "description": "",
-    "source": "GAMER520",
-    "date": "2026-11-28 07:00",
-    "type": "",
-    "platform": "GAMER520"
-  },
-  {
-    "title": "创作者大亨 Creator Tycoon|官方中文|Build.26983211+全DLC|解压即撸|",
-    "url": "https://www.gamer520.com/126915.html",
-    "image": "https://img.odbgo.com/i/2026/11/28/6b0a8027566d0.jpg",
-    "description": "",
-    "source": "GAMER520",
-    "date": "2026-11-28 07:00",
-    "type": "",
-    "platform": "GAMER520"
-  },
-  {
     "title": "温馨摩卡咖啡馆 Cozy Moka|官方中文|Build.26984331+全DLC|解压即撸|",
     "url": "https://www.gamer520.com/126913.html",
     "image": "https://img.odbgo.com/i/2026/11/28/6b0a7fa4cd003.jpg",
@@ -2023,6 +2043,87 @@
     "description": "",
     "source": "GAMER520",
     "date": "2026-11-28 07:00",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "战争机器 事变日|中字-国语|Build.26886079-兽潮围城-破晓之怒+预购特典+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/123443.html",
+    "image": "https://img.odbgo.com/i/2026/10/07/6ac57d52b237a.jpg",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-27 09:00",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "杀戮尖塔2|豪华中文|Build.26909018+全DLC+修改器|解压即撸|",
+    "url": "https://www.gamer520.com/109811.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2868840/79554005d32373d878388187da9faddd812b0ef2/capsule_616x353.jpg?t=1761875177",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-27 08:00",
+    "type": "",
+    "platform": "GAMER520",
+    "rank_hot": 81
+  },
+  {
+    "title": "英雄连3|豪华中文|V3.0.3.52650+火炬行动DLC-铁潮压境-战壕残歌+预购特典+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/69543.html",
+    "image": "https://img.odbgo.com/i/2026/11/27/6b08ddd6e6a01.jpg",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-27 07:59",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "塞尔达传说 风之杖HD|官方中文|V0.5.2-4K240帧+全DLC-支持手柄|解压即撸|",
+    "url": "https://www.gamer520.com/126838.html",
+    "image": "https://img.odbgo.com/i/2026/11/27/6b08fd454739c.jpg",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-27 07:58",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "万剑之残破修仙界|官方中文|Build.26081895+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/126840.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2965060/0dfb4f8325f63c6b4e0637879e6847d7fe68e3af/capsule_616x353_schinese.jpg?t=1792348803",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-27 07:58",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "龙胤立志传|豪华中文|Build.26635983-山河皆泣血-天下拜英雄+支持者DLC|解压即撸|",
+    "url": "https://www.gamer520.com/104670.html",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3202030/036c60ce244e123790ce745264c3b07a352d54ab/capsule_616x353.jpg?t=1766630464",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-27 07:55",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "造化仙缘|官方中文|Build.26937799-灵域封王-神契之约+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/117563.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2377930/0714d882804f530ff742b1dc80c385b8b5c2e297/capsule_616x353_schinese.jpg?t=1785119079",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-27 07:50",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "生存日志|官方中文|Build.26943964-末日余烬-废土重生+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/119994.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/4164790/467389f025efc5f687111ad87e7dffb7e39514f7/capsule_616x353_schinese.jpg?t=1786539085",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-27 07:46",
     "type": "",
     "platform": "GAMER520"
   },
@@ -2547,6 +2648,86 @@
     "platform": "GAMER520"
   },
   {
+    "title": "劫后公司|官方中文|Build.26899198-尸潮来袭-灰烬家园+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/94703.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3337140/93b2094dbcbde82fc49048c64a89edb6e9fe38c1/capsule_616x353_alt_assets_4_schinese.jpg?t=1791989525",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-26 06:05",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "私掠与复仇|官方中文|Build.26913754+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/126309.html",
+    "image": "https://img.odbgo.com/i/2026/11/26/6b076a17290c8.jpg",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-26 06:03",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "求救信号 荒岛求生|官方中文|Build.26926298+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/125253.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1686230/9ca5eafdd584f0b283d039fd8f957661f5def5f2/capsule_616x353.jpg?t=1793639498",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-26 06:02",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "守住黎明|官方中文|Build.26861005+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/126498.html",
+    "image": "https://img.odbgo.com/i/2026/11/23/6b038dca9e2f8.jpg",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-26 06:01",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "移形改命 Forge the Fates|官方中文|Build.26893816+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/126766.html",
+    "image": "https://img.odbgo.com/i/2026/11/26/6b07f75275cef.jpg",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-26 06:00",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "摔倒致富 Incremental Pain Profit|官方中文|Build.26941478+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/126764.html",
+    "image": "https://img.odbgo.com/i/2026/11/26/6b07f69b524a2.jpg",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-26 06:00",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "审判幸存者|官方中文|Build.26820593+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/115327.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3762660/cec73b98880f0ef807687b71dd09df83dd73a3d8/capsule_616x353.jpg?t=1780932353",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-26 06:00",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "塞尔达无双 灾厄启示录|V1.41-4K240帧+全DLC-支持手柄|解压即撸|",
+    "url": "https://www.gamer520.com/126648.html",
+    "image": "https://img.odbgo.com/i/2026/11/25/6b0638a0289aa.jpg",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-25 07:30",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
     "title": "恶魔之魂 重置版|豪华中文|V1.007.000Fix+预购特典+全DLC|解压即撸|",
     "url": "https://www.gamer520.com/124712.html",
     "image": "https://img.odbgo.com/i/2026/10/27/6adfe964f27c9.jpg",
@@ -2783,86 +2964,6 @@
     "description": "",
     "source": "GAMER520",
     "date": "2026-11-25 07:08",
-    "type": "",
-    "platform": "GAMER520"
-  },
-  {
-    "title": "凡人之罪|官方中文|Build.26839822+全DLC|解压即撸|",
-    "url": "https://www.gamer520.com/98647.html",
-    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1494810/2ed425efc032484ac9097b69f1a7894a499fb10b/capsule_616x353.jpg?t=1753983585",
-    "description": "",
-    "source": "GAMER520",
-    "date": "2026-11-25 07:07",
-    "type": "",
-    "platform": "GAMER520"
-  },
-  {
-    "title": "土豆兄弟|官方中文|Build.26865350-求痛得痛-张牙舞爪-深海魔怪DLC+本地合作模式+全DLC|解压即撸|",
-    "url": "https://www.gamer520.com/42209.html",
-    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1942280/8efb11a0eb84173920e1319ed22a99eb5589cd15/capsule_616x353_alt_assets_1.jpg?t=1761582030",
-    "description": "",
-    "source": "GAMER520",
-    "date": "2026-11-25 07:06",
-    "type": "",
-    "platform": "GAMER520"
-  },
-  {
-    "title": "艾斯莱邦 Eslabong|官方中文|Build.26856521+全DLC|解压即撸|",
-    "url": "https://www.gamer520.com/120758.html",
-    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/4560660/8810bda4e5b51e1e614ce5ac0c580fbae5618d47/capsule_616x353.jpg?t=1787590753",
-    "description": "",
-    "source": "GAMER520",
-    "date": "2026-11-25 07:05",
-    "type": "",
-    "platform": "GAMER520"
-  },
-  {
-    "title": "僵尸不存在|豪华中文|Build.26799228+全DLC|解压即撸|",
-    "url": "https://www.gamer520.com/125994.html",
-    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/5185890/b81ce47d316a0b28e1f54f038f35de1ccf4bfa44/capsule_616x353.jpg?t=1794682323",
-    "description": "",
-    "source": "GAMER520",
-    "date": "2026-11-25 07:05",
-    "type": "",
-    "platform": "GAMER520"
-  },
-  {
-    "title": "风马传说|豪华中文|Build.26624710+预购特典+全DLC|解压即撸|",
-    "url": "https://www.gamer520.com/109696.html",
-    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2697000/8f1bef2efe7c8607e7f0a684cd2778fcad41e374/capsule_616x353.jpg?t=1772552232",
-    "description": "",
-    "source": "GAMER520",
-    "date": "2026-11-25 07:04",
-    "type": "",
-    "platform": "GAMER520"
-  },
-  {
-    "title": "沉星之序|官方中文|Build.26825502+全DLC|解压即撸|",
-    "url": "https://www.gamer520.com/123582.html",
-    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/499170/60f77d8342c8537615942c7598eedf88c44ae021/capsule_616x353_schinese.jpg?t=1793039241",
-    "description": "",
-    "source": "GAMER520",
-    "date": "2026-11-25 07:03",
-    "type": "",
-    "platform": "GAMER520"
-  },
-  {
-    "title": "超时空地牢|官方中文|Build.26844766+全DLC|解压即撸|",
-    "url": "https://www.gamer520.com/114294.html",
-    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1969810/72ed87430727fc2d669be11c9e2fae22175b88f6/capsule_616x353_schinese.jpg?t=1779768389",
-    "description": "",
-    "source": "GAMER520",
-    "date": "2026-11-25 07:03",
-    "type": "",
-    "platform": "GAMER520"
-  },
-  {
-    "title": "工人与资源 苏维埃共和国|官方中文|Build.26869140+太空计划DLC+全DLC|解压即撸|",
-    "url": "https://www.gamer520.com/78328.html",
-    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/784150/capsule_616x353_schinese.jpg?t=1718903385",
-    "description": "",
-    "source": "GAMER520",
-    "date": "2026-11-25 07:01",
     "type": "",
     "platform": "GAMER520"
   },
@@ -3442,7 +3543,7 @@
     "date": "2026-09-13 10:00",
     "type": "",
     "platform": "GAMER520",
-    "rank_hot": 57
+    "rank_hot": 58
   },
   {
     "title": "只狼 影逝二度|豪华中文|最终年度版-影月剑魂+预购特典+全DLC+修改器-支持手柄|解压即撸|",
@@ -3486,7 +3587,7 @@
     "date": "2026-10-31 10:00",
     "type": "",
     "platform": "GAMER520",
-    "rank_hot": 62
+    "rank_hot": 63
   },
   {
     "title": "铁拳8|豪华中文|V3.03.02-震魂裂魄-灭世狂澜+预购特典+全DLC+全季票-支持手柄|解压即撸|",
@@ -3497,7 +3598,7 @@
     "date": "2026-11-24 07:50",
     "type": "",
     "platform": "GAMER520",
-    "rank_hot": 63
+    "rank_hot": 64
   },
   {
     "title": "诸天刷宝录 支持者版|官方中文|Build.21463282+四方神界DLC-神纹觉醒-万界逍遥+全DLC|解压即撸|",
@@ -3508,7 +3609,7 @@
     "date": "2026-01-13 06:17",
     "type": "",
     "platform": "GAMER520",
-    "rank_hot": 64
+    "rank_hot": 65
   },
   {
     "title": "致命解药|中字-国语|Build.22848365-夜幕狂袭-魅影危城+整合MOD+全DLC-支持手柄|解压即撸|",
@@ -3519,7 +3620,7 @@
     "date": "2026-04-22 08:05",
     "type": "",
     "platform": "GAMER520",
-    "rank_hot": 65
+    "rank_hot": 66
   },
   {
     "title": "黑神话 悟空|巨量新增MOD合集+画质MOD+性能MOD+外观MOD+武器MOD+功能MOD+存档+修改器",
@@ -3530,7 +3631,7 @@
     "date": "2024-09-05 10:10",
     "type": "",
     "platform": "GAMER520",
-    "rank_hot": 66
+    "rank_hot": 67
   },
   {
     "title": "三国真龙传|官方中文|Build.25644768-古剑掠影-龙啸九天+全DLC|解压即撸|",
@@ -3676,17 +3777,6 @@
     "type": "",
     "platform": "GAMER520",
     "rank_hot": 80
-  },
-  {
-    "title": "杀戮尖塔2|豪华中文|Build.26909018+全DLC+修改器|解压即撸|",
-    "url": "https://www.gamer520.com/109811.html",
-    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2868840/79554005d32373d878388187da9faddd812b0ef2/capsule_616x353.jpg?t=1761875177",
-    "description": "",
-    "source": "GAMER520",
-    "date": "2026-11-27 08:00",
-    "type": "",
-    "platform": "GAMER520",
-    "rank_hot": 81
   },
   {
     "title": "幻灵降世录 女巫的面纱|豪华中文|V1.3.16Fix-快速远征+幻影竞技场-宿命之渊-断魂荒冢+全DLC|解压即撸|",

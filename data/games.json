@@ -180,16 +180,6 @@
     "platform": "3DM"
   },
   {
-    "title": "我的世界",
-    "url": "https://ol.3dmgame.com/mc/",
-    "image": "https://olimg.3dmgame.com/uploads/images/thumbsmall/20231222/1703211343_467464.jpg",
-    "description": "类型：沙盒 | 制作：Mojang | 平台：PC | 发行：网易游戏",
-    "source": "3DM-排行榜",
-    "date": "",
-    "type": "沙盒",
-    "platform": "3DM"
-  },
-  {
     "title": "炉石传说",
     "url": "https://ol.3dmgame.com/luscs/",
     "image": "https://olimg.3dmgame.com/uploads/images/thumbbig/20171117/1510918996_390511.jpg",
@@ -197,6 +187,16 @@
     "source": "3DM-排行榜",
     "date": "",
     "type": "卡牌",
+    "platform": "3DM"
+  },
+  {
+    "title": "我的世界",
+    "url": "https://ol.3dmgame.com/mc/",
+    "image": "https://olimg.3dmgame.com/uploads/images/thumbsmall/20231222/1703211343_467464.jpg",
+    "description": "类型：沙盒 | 制作：Mojang | 平台：PC | 发行：网易游戏",
+    "source": "3DM-排行榜",
+    "date": "",
+    "type": "沙盒",
     "platform": "3DM"
   },
   {
@@ -1160,7 +1160,7 @@
     "date": "2026-12-07 07:20",
     "type": "",
     "platform": "GAMER520",
-    "rank_hot": 56
+    "rank_hot": 55
   },
   {
     "title": "九州之士|官方中文|Build.27183239+全DLC|解压即撸|",
@@ -3459,23 +3459,23 @@
     "rank_hot": 50
   },
   {
-    "title": "活侠传|官方中文|Build.26844506-天命无常-魂断江湖+全DLC|解压即撸|",
-    "url": "https://www.gamer520.com/78042.html",
-    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1859910/capsule_616x353.jpg?t=1780993657",
-    "description": "",
-    "source": "GAMER520",
-    "date": "2026-11-23 07:21",
-    "type": "",
-    "platform": "GAMER520",
-    "rank_hot": 52
-  },
-  {
     "title": "双影奇境|中字-国语|Build.18353366+预购特典+全DLC-支持手柄|解压即撸|",
     "url": "https://www.gamer520.com/89490.html",
     "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2001120/5a3209f496e911ff2fa6dccd58c682c89632d09b/capsule_616x353.jpg?t=1747683986",
     "description": "",
     "source": "GAMER520",
     "date": "2026-01-08 08:10",
+    "type": "",
+    "platform": "GAMER520",
+    "rank_hot": 52
+  },
+  {
+    "title": "活侠传|官方中文|Build.26844506-天命无常-魂断江湖+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/78042.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1859910/capsule_616x353.jpg?t=1780993657",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-11-23 07:21",
     "type": "",
     "platform": "GAMER520",
     "rank_hot": 53
@@ -3500,7 +3500,7 @@
     "date": "2026-08-27 08:00",
     "type": "",
     "platform": "GAMER520",
-    "rank_hot": 55
+    "rank_hot": 56
   },
   {
     "title": "明末 渊虚之羽|豪华中文|Build.2235961-逆光封羽-残篇绝响+MOD合集+全DLC+修改器|解压即撸|",

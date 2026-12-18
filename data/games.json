@@ -180,16 +180,6 @@
     "platform": "3DM"
   },
   {
-    "title": "炉石传说",
-    "url": "https://ol.3dmgame.com/luscs/",
-    "image": "https://olimg.3dmgame.com/uploads/images/thumbbig/20171117/1510918996_390511.jpg",
-    "description": "类型：卡牌 | 制作：暴雪娱乐 | 平台：PC | 发行：暴雪战网",
-    "source": "3DM-排行榜",
-    "date": "",
-    "type": "卡牌",
-    "platform": "3DM"
-  },
-  {
     "title": "穿越火线",
     "url": "https://ol.3dmgame.com/cf/",
     "image": "https://olimg.3dmgame.com/uploads/images/thumbbig/20171117/1510916411_511325.jpg",
@@ -197,6 +187,16 @@
     "source": "3DM-排行榜",
     "date": "",
     "type": "射击",
+    "platform": "3DM"
+  },
+  {
+    "title": "炉石传说",
+    "url": "https://ol.3dmgame.com/luscs/",
+    "image": "https://olimg.3dmgame.com/uploads/images/thumbbig/20171117/1510918996_390511.jpg",
+    "description": "类型：卡牌 | 制作：暴雪娱乐 | 平台：PC | 发行：暴雪战网",
+    "source": "3DM-排行榜",
+    "date": "",
+    "type": "卡牌",
     "platform": "3DM"
   },
   {
@@ -1049,7 +1049,7 @@
     "date": "2026-12-18 06:19",
     "type": "",
     "platform": "GAMER520",
-    "rank_hot": 65
+    "rank_hot": 64
   },
   {
     "title": "魔法门之英雄无敌 上古纪元|豪华中文|Build.27416097+全DLC|解压即撸|",
@@ -1433,7 +1433,7 @@
     "date": "2026-12-17 09:30",
     "type": "",
     "platform": "GAMER520",
-    "rank_hot": 69
+    "rank_hot": 68
   },
   {
     "title": "漫威暗夜之子 传奇版|豪华中文|Build.26813415-嗜血风暴-邪恶救赎+预购特典+全DLC+全季票|解压即撸|",
@@ -1464,7 +1464,7 @@
     "date": "2026-12-17 07:31",
     "type": "",
     "platform": "GAMER520",
-    "rank_hot": 51
+    "rank_hot": 50
   },
   {
     "title": "吸血鬼幸存者|豪华中文|Build.27402167+血月遗产DLC+全DLC|解压即撸|",
@@ -2008,6 +2008,56 @@
     "description": "",
     "source": "GAMER520",
     "date": "2026-12-16 07:06",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "小小堡垒 Tiny Fortress|官方中文|Build.27374855+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/147465.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/4352900/c214b742f84d90298569cddd680f474b6dfecb7f/capsule_616x353.jpg?t=1797235717",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-12-16 07:05",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "驯牌师 Decktamer|豪华中文|Build.27378282+全DLC解压即撸|",
+    "url": "https://www.gamer520.com/102924.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2870340/e6c139534b3aad60df61729bde8c37c8694262f6/capsule_616x353_alt_assets_5.jpg?t=1788612712",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-12-16 07:03",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "终极幸运之塔|官方中文|Build.27314187+全DLC-支持手柄|解压即撸|",
+    "url": "https://www.gamer520.com/82127.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1700270/4218c27f6910824427e13640ae2fd2d0b0e1d5fb/capsule_616x353_schinese.jpg?t=1745531006",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-12-16 07:02",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "沙堡 Sandcastle|官方中文|Build.27379051+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/152464.html",
+    "image": "https://img.odbgo.com/i/2026/12/16/6b22aceebb477.jpg",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-12-16 07:00",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
+    "title": "游戏开发商 Game Developer Tycoon|官方中文|Build.27384408+全DLC|解压即撸|",
+    "url": "https://www.gamer520.com/152488.html",
+    "image": "https://img.odbgo.com/i/2026/12/16/6b22b306e1d51.jpg",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-12-16 07:00",
     "type": "",
     "platform": "GAMER520"
   },
@@ -3476,7 +3526,7 @@
     "date": "2026-11-13 08:00",
     "type": "",
     "platform": "GAMER520",
-    "rank_hot": 50
+    "rank_hot": 51
   },
   {
     "title": "双影奇境|中字-国语|Build.18353366+预购特典+全DLC-支持手柄|解压即撸|",
@@ -3597,7 +3647,7 @@
     "date": "2026-10-31 10:00",
     "type": "",
     "platform": "GAMER520",
-    "rank_hot": 64
+    "rank_hot": 65
   },
   {
     "title": "致命解药|中字-国语|Build.22848365-夜幕狂袭-魅影危城+整合MOD+全DLC-支持手柄|解压即撸|",
@@ -3630,7 +3680,7 @@
     "date": "2026-10-08 05:15",
     "type": "",
     "platform": "GAMER520",
-    "rank_hot": 68
+    "rank_hot": 69
   },
   {
     "title": "翼星求生|官方中文|Build.24941209+霜降前哨DLC星渊逐影-尘寰御猎+全DLC+修改器|解压即撸|",

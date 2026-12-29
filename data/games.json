@@ -1000,6 +1000,16 @@
     "platform": "ali213"
   },
   {
+    "title": "大航海时代II 复刻版 HD-2D|豪华中文|V0.9.7-苍穹之帆-七海逐梦-支持手柄|解压即撸|",
+    "url": "https://www.gamer520.com/153277.html",
+    "image": "https://img.odbgo.com/i/2026/12/29/6b335cac20277.jpg",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-12-29 12:00",
+    "type": "",
+    "platform": "GAMER520"
+  },
+  {
     "title": "侠盗猎车手6 完整版|豪华中文|V1.0.2.1+全DLC-支持手柄|解压即撸|",
     "url": "https://www.gamer520.com/126537.html",
     "image": "https://img.odbgo.com/i/2026/12/10/6b1a0077ae35a.jpg",
@@ -3002,16 +3012,6 @@
     "platform": "GAMER520"
   },
   {
-    "title": "放置地下城 无尽远征|官方中文|Build.27430083+全DLC|解压即撸|",
-    "url": "https://www.gamer520.com/124046.html",
-    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/5242520/068820476d2dd513029b8f81b8b90dafe7699a15/capsule_616x353_schinese.jpg?t=1792038525",
-    "description": "",
-    "source": "GAMER520",
-    "date": "2026-12-23 06:20",
-    "type": "",
-    "platform": "GAMER520"
-  },
-  {
     "title": "[顶置]PC近期爆火游戏 汇总贴",
     "url": "https://www.gamer520.com/56286.html",
     "image": "https://img.odbgo.com/i/2026/09/19/6aae17fe31f4d.jpg",
@@ -3590,23 +3590,23 @@
     "rank_hot": 59
   },
   {
-    "title": "神话时代 重述高级版|中字-国语|V19.18883.0+黑曜石之镜DLC-全季票-新纪元+全DLC+季票|解压即撸|",
-    "url": "https://www.gamer520.com/81402.html",
-    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1934680/capsule_616x353.jpg?t=1724366122",
-    "description": "",
-    "source": "GAMER520",
-    "date": "2026-12-08 08:05",
-    "type": "",
-    "platform": "GAMER520",
-    "rank_hot": 60
-  },
-  {
     "title": "明末 欲火重生|中字-国语|Build.27192519-逆脉碎劲-寒锋踏月+全DLC|解压即撸|",
     "url": "https://www.gamer520.com/102264.html",
     "image": "https://img.odbgo.com/i/2026/09/12/6aa4ce44697f5.jpg",
     "description": "",
     "source": "GAMER520",
     "date": "2026-12-09 07:12",
+    "type": "",
+    "platform": "GAMER520",
+    "rank_hot": 60
+  },
+  {
+    "title": "神话时代 重述高级版|中字-国语|V19.18883.0+黑曜石之镜DLC-全季票-新纪元+全DLC+季票|解压即撸|",
+    "url": "https://www.gamer520.com/81402.html",
+    "image": "https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1934680/capsule_616x353.jpg?t=1724366122",
+    "description": "",
+    "source": "GAMER520",
+    "date": "2026-12-08 08:05",
     "type": "",
     "platform": "GAMER520",
     "rank_hot": 61
